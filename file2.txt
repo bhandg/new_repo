@@ -1,3 +1,5 @@
 HI Git is version control tool
 
-Its Distributes
+Its Distribute
+
+used to tarck code history
